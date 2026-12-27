@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>God's Eye — World View</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230a1013' stroke='%2383ced0'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2383ced0'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+          <span>GOD'S EYE</span>
+        </div>
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-link active" data-view="world">WORLD VIEW</button>
+          <button class="nav-link" data-view="network">NETWORK</button>
+          <button class="nav-link" data-view="alerts">ALERTS <b>04</b></button>
+        </nav>
+        <div class="status"><span></span> DEMO MODE</div>
+      </header>
+
+      <main>
+        <canvas id="globe" aria-label="Interactive world globe"></canvas>
+
+        <section class="left-panel">
+          <p class="eyebrow">SIMULATED GLOBAL FEED</p>
+          <h1>Earth in<br />real time</h1>
+          <p class="summary">An illustrative overview of planetary systems, regional conditions, and global signal flows.</p>
+
+          <div class="clock">
+            <span id="utc">21:08:42 UTC</span>
+            <small id="date">27 DEC 2026</small>
+          </div>
+
+          <div class="metric-grid">
+            <article><small>ACTIVE NODES</small><strong>1,248</strong><em>+12.4%</em></article>
+            <article><small>DATA FLOW</small><strong>8.42</strong><em>TB/S</em></article>
+            <article><small>REGIONS</small><strong>196</strong><em>ONLINE</em></article>
+          </div>
+
+          <section class="snapshot" aria-label="Planetary snapshot, illustrative demo data">
+            <div class="snapshot-heading"><span>PLANETARY SNAPSHOT</span><span>DEMO</span></div>
+            <div class="snapshot-grid">
+              <article><small>CLOUD COVER</small><strong>62<em>%</em></strong><div class="meter"><i style="width:62%"></i></div></article>
+              <article><small>OCEAN TEMP.</small><strong>18.4<em>°C</em></strong><div class="meter"><i style="width:54%"></i></div></article>
+              <article><small>SOLAR WIND</small><strong>412<em>km/s</em></strong><div class="meter"><i style="width:38%"></i></div></article>
+            </div>
+          </section>
+        </section>
+
+        <aside class="right-panel">
+          <div class="panel-heading">
+            <span>REGIONAL SIGNALS</span>
+            <button id="pauseButton" title="Pause activity">Ⅱ</button>
+          </div>
+          <div class="activity">
+            <article>
+              <div><span class="dot cyan"></span><p>North Atlantic<small>Signal relay</small></p></div>
+              <strong>98.2<small>%</small></strong>
+            </article>
+            <article>
+              <div><span class="dot amber"></span><p>Central Europe<small>Traffic anomaly</small></p></div>
+              <strong>73.6<small>%</small></strong>
+            </article>
+            <article>
+              <div><span class="dot green"></span><p>East Asia<small>Node cluster</small></p></div>
+              <strong>91.4<small>%</small></strong>
+            </article>
+            <article>
+              <div><span class="dot red"></span><p>South Pacific<small>Weather system</small></p></div>
+              <strong>44.8<small>%</small></strong>
+            </article>
+          </div>
+
+          <div class="globe-controls">
+            <button id="resetView" title="Reset view">⌾</button>
+            <button id="zoomOut" title="Zoom out">−</button>
+            <span id="zoomLevel">100%</span>
+            <button id="zoomIn" title="Zoom in">＋</button>
+          </div>
+
+          <section class="layers" aria-label="Globe layers">
+            <div class="layers-heading"><span>MAP LAYERS</span><small>TOGGLE OVERLAYS</small></div>
+            <button class="layer-toggle" data-layer="routes" aria-pressed="true"><i class="layer-icon route-icon"></i><span>Signal routes</span><b>ON</b></button>
+            <button class="layer-toggle" data-layer="stations" aria-pressed="true"><i class="layer-icon station-icon"></i><span>Network nodes</span><b>ON</b></button>
+            <button class="layer-toggle" data-layer="climate" aria-pressed="false"><i class="layer-icon climate-icon"></i><span>Climate bands</span><b>OFF</b></button>
+          </section>
+        </aside>
+
+        <div class="legend">
+          <span><i class="cyan"></i> INFRASTRUCTURE</span>
+          <span><i class="green"></i> ENVIRONMENT</span>
+          <span><i class="amber"></i> ANOMALY</span>
+          <span class="demo-note">ILLUSTRATIVE DEMO DATA · NOT A LIVE MONITORING SERVICE</span>
+        </div>
+
+        <section class="event-strip" aria-label="Sample regional activity">
+          <div class="event-title"><span class="pulse-dot"></span><span>FIELD NOTES</span><small>DEMO FEED</small></div>
+          <article><time>12:34 UTC</time><span>North Atlantic relay path established</span><i class="cyan"></i></article>
+          <article><time>12:31 UTC</time><span>Cloud band crossing equatorial Pacific</span><i class="green"></i></article>
+          <article><time>12:26 UTC</time><span>European node cluster at nominal load</span><i class="amber"></i></article>
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
